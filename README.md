@@ -5,7 +5,7 @@ Pale Spectrum Access is a mod that makes Pale Spectrum - Part Two of the Book of
 It works with NVDA, JAWS and other Windows screen readers, and falls back to Windows' built-in voices if no screen reader is running. You play with the keyboard.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
-- Support shaysters on Ko-fi: <https://ko-fi.com/shaysters>
+- Support shaysters on Patreon: <https://patreon.com/ShayMods626>
 
 Version 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what has changed.
 
