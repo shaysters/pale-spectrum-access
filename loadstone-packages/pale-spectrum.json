@@ -8,6 +8,10 @@
       "appId": 554180,
       "dirName": "Pale Spectrum - Part Two of the Book of Gray Magic"
     },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "Pale Spectrum.exe"
     ]

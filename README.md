@@ -23,7 +23,7 @@ The mod has been tested with the Steam version (game version 1.1). The itch.io a
 1. Close the game if it's running.
 2. Download **PaleSpectrumAccessInstaller.exe** from the [latest release](https://github.com/shaysters/pale-spectrum-access/releases/latest). It needs 64-bit Windows 10 or later.
 3. Run it. Windows SmartScreen may warn that the app is unrecognized, because the installer is not code-signed. Choose **More info**, then **Run anyway**.
-4. The installer finds your Steam copy of the game by itself. For an itch.io or DRM-free copy, or if it can't find the game, use the Browse button next to the game folder and choose the folder that contains `Pale Spectrum.exe`.
+4. The installer finds the game by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. If it can't, use the Browse button next to the game folder and choose the folder that contains `Pale Spectrum.exe`.
 5. Choose **Install**.
 6. Start your screen reader, then start the game. The mod starts speaking at the main menu.
 
