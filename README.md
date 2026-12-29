@@ -117,6 +117,8 @@ Speech is provided by [Prism](https://github.com/ethindp/prism) by Ethin Probst,
 
 Pale Spectrum is made by Ithaqua Labs. This mod isn't affiliated with or endorsed by Ithaqua Labs.
 
+The mod is under the [MIT license](https://github.com/shaysters/pale-spectrum-access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 Release instructions are in [DEVELOPING.md](DEVELOPING.md).
